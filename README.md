@@ -12,6 +12,7 @@ conducted in partnership with
 - [Figures](ExamDoc_GitHub/figures/)
 - [Evidence and methodology guide](ExamDoc_GitHub/docs/EVIDENCE.md)
 - [Dependencies](ExamDoc_GitHub/requirements.txt)
+- [Preliminary research results](preliminary_results/)
 
 ## Overview
 
