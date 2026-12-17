@@ -3,6 +3,7 @@
 Research project at Astana IT University,
 conducted in partnership with
 [CORE](https://github.com/core-aitu).
+This research paper is being prepared for submission to the [IEEE DG 2027 Student Conference](https://sc.astanait.edu.kz/).
 
 ## Research Materials
 
