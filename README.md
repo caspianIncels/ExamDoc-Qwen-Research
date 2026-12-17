@@ -1,6 +1,8 @@
 # ExamDoc — Qwen2.5-VL Robustness Evaluation
 
-Research project at Astana IT University.
+Research project at Astana IT University,
+conducted in partnership with
+[CORE](https://github.com/core-aitu).
 
 ## Research Materials
 
