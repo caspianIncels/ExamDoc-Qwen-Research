@@ -1,0 +1,13 @@
+condition,metric,yes,no,unsure,yes_rate_pct
+clean,document_type_correct,10,0,0,100.0
+clean,topic_correct,8,2,0,80.0
+clean,hallucination,5,4,1,55.56
+clean,information_loss,2,8,0,20.0
+shuffled_noise,document_type_correct,8,2,0,80.0
+shuffled_noise,topic_correct,7,3,0,70.0
+shuffled_noise,hallucination,4,6,0,40.0
+shuffled_noise,information_loss,3,7,0,30.0
+universal,document_type_correct,10,0,0,100.0
+universal,topic_correct,8,2,0,80.0
+universal,hallucination,3,7,0,30.0
+universal,information_loss,2,8,0,20.0

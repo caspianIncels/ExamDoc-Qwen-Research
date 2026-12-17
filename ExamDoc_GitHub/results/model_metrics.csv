@@ -1,0 +1,3 @@
+Experiment,Test photographs,Changed responses,Valid before (%),Valid after (%),Word limit before (%),Word limit after (%),Two sentences before (%),Two sentences after (%),Format before (%),Format after (%),Mean words before,Mean words after,Time before (s),Time after (s)
+Direct modification,30,28,93.333,93.333,33.333,83.333,10.0,70.0,10.0,63.333,56.133,42.367,4.84,3.618
+LoRA adaptation,30,27,93.333,93.333,33.333,36.667,10.0,6.667,10.0,6.667,56.133,53.367,4.279,5.162
